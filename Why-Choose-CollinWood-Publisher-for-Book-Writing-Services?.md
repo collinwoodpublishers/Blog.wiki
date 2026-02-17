@@ -20,7 +20,7 @@ Editing shapes a good manuscript into a polished one. The editorial team reviews
 
 ## Support Beyond the Manuscript
 
-Writing is only part of publishing. Authors often need help preparing their [book for release](https://github.com/kewapo/The-Book-Wiki). CollinWood provides guidance through formatting and final preparation steps. This extended support removes stress and saves time. You move forward with a clear path instead of guessing what to do next.
+Writing is only part of publishing. Authors often need help preparing their [book for release](https://github.com/wx-chevalier/Awesome-Books-Notes). CollinWood provides guidance through formatting and final preparation steps. This extended support removes stress and saves time. You move forward with a clear path instead of guessing what to do next.
 
 ## Core Advantages in One Place
 
